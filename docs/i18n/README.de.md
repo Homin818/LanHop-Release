@@ -36,7 +36,7 @@
 | **iOS / iPadOS** | iOS 17+ · iPhone & iPad | ✅ Verfügbar | [App Store](https://apps.apple.com/app/id6846344981) | — |
 | **Android** | Android 8.0+ · ARM64 + x86_64 · Smartphone, Foldable, Tablet & Auto | ✅ Verfügbar | [LanHop-1.0.0-android-direct.apk](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) (`17 MB`) | [China CDN APK](https://mmetap.com/lanhop/releases/LanHop-1.0.0-android-direct.apk) |
 | **HarmonyOS NEXT** | HarmonyOS 5.0+ · Smartphone, Tablet & PC | ⏳ Demnächst | Demnächst in AppGallery | — |
-| **Windows** | Windows 10 / 11 · x64 (Standalone Portable) | ✅ Verfügbar | [LanHop-1.0.0-Windows-x64.zip](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-x64.zip) (`65 MB`) | [China CDN ZIP](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-x64.zip) |
+| **Windows** | Windows 10 / 11 · `x64` & `ARM64` | ✅ Verfügbar | [x64](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-x64.zip) (`65 MB`) · [ARM64](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-arm64.zip) (`63 MB`) | [x64 CDN](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-x64.zip) · [ARM64 CDN](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-arm64.zip) |
 
 ---
 
@@ -55,6 +55,7 @@
 LanHop-1.0.0-macOS-universal.dmg : ddb5366a2b9bae845994b81cc694dbcd01746d74369f0c7f5ed151ee30fd7ccf
 LanHop-1.0.0-android-direct.apk  : cede1f501808a4e0d496da74a9e8105ddca7f81a45656616ca64237920b5d794
 LanHop-1.0.0-Windows-x64.zip     : 9df2cf3d021a74b245a5deb8777d8b2b7222dd34073846c2e664b30f359c3613
+LanHop-1.0.0-Windows-arm64.zip   : 6d443df5a7b54f35794ba0bdd3530cb2782510eda84650a693a4609cda2fafb2
 ```
 
 ---
