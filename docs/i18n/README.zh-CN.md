@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/lanhop-icon.png" width="96" height="96" alt="LanHop Logo" />
+  <img src="../../assets/lanhop-icon.png" width="96" height="96" alt="LanHop Logo" />
   <h1>邻跃 LanHop — 官方发布仓库</h1>
   <p><strong>纯离线 · 零云端 · TLS 1.3 加密 · 全平台原生局域网高速文件与媒体快传</strong></p>
   <p>
@@ -8,7 +8,7 @@
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
   </p>
-  <p>[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)</p>
+  <p>[English](../../README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)</p>
 </div>
 
 ---
@@ -19,7 +19,7 @@
 
 | iOS / iPadOS（App Store 非大陆区） | Android 正式版 APK | LanHop 官网（智能分流） |
 | :---: | :---: | :---: |
-| <img src="assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="assets/website-qr.png" width="160" alt="Website QR" /> |
+| <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
 | [打开 App Store](https://apps.apple.com/app/id6846344981) | [下载 APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [访问官网](https://mmetap.com/lanhop/) |
 
 </div>

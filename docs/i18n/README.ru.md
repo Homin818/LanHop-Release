@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/lanhop-icon.png" width="96" height="96" alt="LanHop Logo" />
+  <img src="../../assets/lanhop-icon.png" width="96" height="96" alt="LanHop Logo" />
   <h1>LanHop — Официальные релизы</h1>
   <p><strong>100% офлайн, без облака, нативная передача файлов по локальной сети с шифрованием TLS 1.3</strong></p>
   <p>
@@ -8,7 +8,7 @@
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
   </p>
-  <p>[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · **Русский**</p>
+  <p>[English](../../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · **Русский**</p>
 </div>
 
 ---
@@ -19,7 +19,7 @@
 
 | iOS / iPadOS (App Store) | Android APK напрямую | Официальный сайт |
 | :---: | :---: | :---: |
-| <img src="assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="assets/website-qr.png" width="160" alt="Website QR" /> |
+| <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
 | [Открыть App Store](https://apps.apple.com/app/id6846344981) | [Скачать APK (17 МБ)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Перейти на сайт](https://mmetap.com/lanhop/) |
 
 </div>
