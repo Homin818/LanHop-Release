@@ -62,4 +62,3 @@ LanHop-1.0.0-android-direct.apk  : cede1f501808a4e0d496da74a9e8105ddca7f81a45656
 
 - 🌐 官方网站：https://mmetap.com/lanhop/
 - 🛡️ 隐私政策：https://mmetap.com/lanhop/privacy.html
-- 📋 备案号：`粤ICP备2024339389号-1`
