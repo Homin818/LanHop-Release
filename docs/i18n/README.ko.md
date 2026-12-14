@@ -3,7 +3,7 @@
   <h1>LanHop — 공식 릴리스</h1>
   <p><strong>100% 오프라인 · 클라우드 없음 · TLS 1.3 암호화 초고속 로컬 파일 전송</strong></p>
   <p>
-    <a href="https://mmetap.com/lanhop/"><img src="https://img.shields.io/badge/Website-mmetap.com%2Flanhop-2563EB?style=flat-square" alt="Website" /></a>
+    <a href="https://lanhop.app/"><img src="https://img.shields.io/badge/Website-lanhop.app-2563EB?style=flat-square" alt="Website" /></a>
     <a href="https://github.com/Homin818/LanHop-Release/releases/latest"><img src="https://img.shields.io/github/v/release/Homin818/LanHop-Release?style=flat-square&color=10B981&label=Latest" alt="Latest Release" /></a>
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
@@ -20,7 +20,7 @@
 | iOS / iPadOS (App Store) | Android 공식 APK | 공식 웹사이트 |
 | :---: | :---: | :---: |
 | <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
-| [App Store 열기](https://apps.apple.com/app/id6846344981) | [APK 다운로드 (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [웹사이트 방문](https://mmetap.com/lanhop/) |
+| [App Store 열기](https://apps.apple.com/app/id6846344981) | [APK 다운로드 (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [웹사이트 방문](https://lanhop.app/) |
 
 </div>
 
@@ -62,5 +62,5 @@ LanHop-1.0.0-Windows-arm64.zip   : 6d443df5a7b54f35794ba0bdd3530cb2782510eda8465
 
 ## 🔗 링크
 
-- 🌐 공식 웹사이트: https://mmetap.com/lanhop/
-- 🛡️ 개인정보 처리방침: https://mmetap.com/lanhop/privacy.html
+- 🌐 공식 웹사이트: https://lanhop.app/
+- 🛡️ 개인정보 처리방침: https://lanhop.app/privacy.html

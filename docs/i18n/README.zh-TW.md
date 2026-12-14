@@ -3,7 +3,7 @@
   <h1>鄰躍 LanHop — 官方發布倉庫</h1>
   <p><strong>純離線 · 零雲端 · TLS 1.3 加密 · 全平台原生區網高速檔案與媒體快傳</strong></p>
   <p>
-    <a href="https://mmetap.com/lanhop/"><img src="https://img.shields.io/badge/Website-mmetap.com%2Flanhop-2563EB?style=flat-square" alt="Website" /></a>
+    <a href="https://lanhop.app/"><img src="https://img.shields.io/badge/Website-lanhop.app-2563EB?style=flat-square" alt="Website" /></a>
     <a href="https://github.com/Homin818/LanHop-Release/releases/latest"><img src="https://img.shields.io/github/v/release/Homin818/LanHop-Release?style=flat-square&color=10B981&label=Latest" alt="Latest Release" /></a>
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
@@ -20,7 +20,7 @@
 | iOS / iPadOS（App Store） | Android 正式版 APK | LanHop 官方網站 |
 | :---: | :---: | :---: |
 | <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
-| [開啟 App Store](https://apps.apple.com/app/id6846344981) | [下載 APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [前往官網](https://mmetap.com/lanhop/) |
+| [開啟 App Store](https://apps.apple.com/app/id6846344981) | [下載 APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [前往官網](https://lanhop.app/) |
 
 </div>
 
@@ -62,5 +62,5 @@ LanHop-1.0.0-Windows-arm64.zip   : 6d443df5a7b54f35794ba0bdd3530cb2782510eda8465
 
 ## 🔗 相關連結
 
-- 🌐 官方網站: https://mmetap.com/lanhop/
-- 🛡️ 隱私權政策: https://mmetap.com/lanhop/privacy.html
+- 🌐 官方網站: https://lanhop.app/
+- 🛡️ 隱私權政策: https://lanhop.app/privacy.html

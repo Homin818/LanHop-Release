@@ -3,7 +3,7 @@
   <h1>LanHop — Versions officielles</h1>
   <p><strong>Transfert de fichiers LAN natif 100 % hors ligne, sans cloud et chiffré TLS 1.3</strong></p>
   <p>
-    <a href="https://mmetap.com/lanhop/"><img src="https://img.shields.io/badge/Website-mmetap.com%2Flanhop-2563EB?style=flat-square" alt="Website" /></a>
+    <a href="https://lanhop.app/"><img src="https://img.shields.io/badge/Website-lanhop.app-2563EB?style=flat-square" alt="Website" /></a>
     <a href="https://github.com/Homin818/LanHop-Release/releases/latest"><img src="https://img.shields.io/github/v/release/Homin818/LanHop-Release?style=flat-square&color=10B981&label=Latest" alt="Latest Release" /></a>
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
@@ -20,7 +20,7 @@
 | iOS / iPadOS (App Store) | Android APK direct | Site officiel |
 | :---: | :---: | :---: |
 | <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
-| [Ouvrir l'App Store](https://apps.apple.com/app/id6846344981) | [Télécharger APK (17 Mo)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Visiter le site](https://mmetap.com/lanhop/) |
+| [Ouvrir l'App Store](https://apps.apple.com/app/id6846344981) | [Télécharger APK (17 Mo)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Visiter le site](https://lanhop.app/) |
 
 </div>
 
@@ -62,5 +62,5 @@ LanHop-1.0.0-Windows-arm64.zip   : 6d443df5a7b54f35794ba0bdd3530cb2782510eda8465
 
 ## 🔗 Liens
 
-- 🌐 Site officiel: https://mmetap.com/lanhop/
-- 🛡️ Politique de confidentialité: https://mmetap.com/lanhop/privacy.html
+- 🌐 Site officiel: https://lanhop.app/
+- 🛡️ Politique de confidentialité: https://lanhop.app/privacy.html

@@ -3,7 +3,7 @@
   <h1>邻跃 LanHop — 官方发布仓库</h1>
   <p><strong>纯离线 · 零云端 · TLS 1.3 加密 · 全平台原生局域网高速文件与媒体快传</strong></p>
   <p>
-    <a href="https://mmetap.com/lanhop/"><img src="https://img.shields.io/badge/Website-mmetap.com%2Flanhop-2563EB?style=flat-square" alt="Website" /></a>
+    <a href="https://lanhop.app/"><img src="https://img.shields.io/badge/Website-lanhop.app-2563EB?style=flat-square" alt="Website" /></a>
     <a href="https://github.com/Homin818/LanHop-Release/releases/latest"><img src="https://img.shields.io/github/v/release/Homin818/LanHop-Release?style=flat-square&color=10B981&label=Latest" alt="Latest Release" /></a>
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
@@ -20,7 +20,7 @@
 | iOS / iPadOS（App Store 非大陆区） | Android 正式版 APK | LanHop 官网（智能分流） |
 | :---: | :---: | :---: |
 | <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
-| [打开 App Store](https://apps.apple.com/app/id6846344981) | [下载 APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [访问官网](https://mmetap.com/lanhop/) |
+| [打开 App Store](https://apps.apple.com/app/id6846344981) | [下载 APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [访问官网](https://lanhop.app/) |
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## 📦 全平台下载（v1.0.0）
 
-> 海外推荐走 **GitHub Release**；中国大陆推荐走 **国内高速 CDN**（访问 [官网](https://mmetap.com/lanhop/) 会自动选路）。
+> 海外推荐走 **GitHub Release**；中国大陆推荐走 **国内高速 CDN**（访问 [官网](https://lanhop.app/) 会自动选路）。
 
 | 平台 | 支持设备与架构 | 状态 | 全球下载 (GitHub Release) | 国内高速 (腾讯云 CDN) |
 | :--- | :--- | :---: | :--- | :--- |
@@ -62,5 +62,5 @@ LanHop-1.0.0-Windows-arm64.zip   : 6d443df5a7b54f35794ba0bdd3530cb2782510eda8465
 
 ## 🔗 相关链接
 
-- 🌐 官方网站: https://mmetap.com/lanhop/
-- 🛡️ 隐私政策: https://mmetap.com/lanhop/privacy.html
+- 🌐 官方网站: https://lanhop.app/
+- 🛡️ 隐私政策: https://lanhop.app/privacy.html

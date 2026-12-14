@@ -3,7 +3,7 @@
   <h1>LanHop — Official Releases</h1>
   <p><strong>100% Offline, Zero-Cloud, TLS 1.3 Encrypted Native LAN File & Media Transfer</strong></p>
   <p>
-    <a href="https://mmetap.com/lanhop/"><img src="https://img.shields.io/badge/Website-mmetap.com%2Flanhop-2563EB?style=flat-square" alt="Website" /></a>
+    <a href="https://lanhop.app/"><img src="https://img.shields.io/badge/Website-lanhop.app-2563EB?style=flat-square" alt="Website" /></a>
     <a href="https://github.com/Homin818/LanHop-Release/releases/latest"><img src="https://img.shields.io/github/v/release/Homin818/LanHop-Release?style=flat-square&color=10B981&label=Latest" alt="Latest Release" /></a>
     <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
@@ -20,7 +20,7 @@
 | iOS / iPadOS (App Store) | Android Direct APK | Official Website |
 | :---: | :---: | :---: |
 | <img src="assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="assets/website-qr.png" width="160" alt="Website QR" /> |
-| [Open App Store](https://apps.apple.com/app/id6846344981) | [Download APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Visit Website](https://mmetap.com/lanhop/) |
+| [Open App Store](https://apps.apple.com/app/id6846344981) | [Download APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Visit Website](https://lanhop.app/) |
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## 📦 Downloads (v1.0.0)
 
-> Use **GitHub Release** for global high-speed downloads, or **China CDN** in Mainland China (auto-routed on [mmetap.com/lanhop](https://mmetap.com/lanhop/)).
+> Use **GitHub Release** for global high-speed downloads, or **China CDN** in Mainland China (auto-routed on [lanhop.app](https://lanhop.app/)).
 
 | Platform | Supported Devices | Status | Global (GitHub Release) | China CDN Mirror |
 | :--- | :--- | :---: | :--- | :--- |
@@ -62,5 +62,5 @@ LanHop-1.0.0-Windows-arm64.zip   : 6d443df5a7b54f35794ba0bdd3530cb2782510eda8465
 
 ## 🔗 Links
 
-- 🌐 Official Website: https://mmetap.com/lanhop/
-- 🛡️ Privacy Policy: https://mmetap.com/lanhop/privacy.html
+- 🌐 Official Website: https://lanhop.app/
+- 🛡️ Privacy Policy: https://lanhop.app/privacy.html
