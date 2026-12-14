@@ -36,7 +36,7 @@
 | **iOS / iPadOS** | iOS 17+ · iPhone 與 iPad | ✅ 已發布 | [前往 App Store](https://apps.apple.com/app/id6846344981) | — |
 | **Android** | Android 8.0+ · ARM64 + x86_64 · 手機 / 摺疊機 / 平板 / 車機 | ✅ 已發布 | [LanHop-1.0.0-android-direct.apk](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) (`17 MB`) | [中國大陸 CDN APK](https://mmetap.com/lanhop/releases/LanHop-1.0.0-android-direct.apk) |
 | **HarmonyOS NEXT** | HarmonyOS 5.0+ · 手機 / 平板 / PC (2in1) | ⏳ 即將推出 | 華為應用市場即將上架 | — |
-| **Windows** | Windows 10 / 11 · x64 | ⏳ 即將推出 | Windows 版即將推出 | — |
+| **Windows** | Windows 10 / 11 · x64 (Standalone Portable) | ✅ 已發布 | [LanHop-1.0.0-Windows-x64.zip](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-x64.zip) (`65 MB`) | [中國大陸 CDN ZIP](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-x64.zip) |
 
 ---
 
@@ -54,6 +54,7 @@
 ```text
 LanHop-1.0.0-macOS-universal.dmg : ddb5366a2b9bae845994b81cc694dbcd01746d74369f0c7f5ed151ee30fd7ccf
 LanHop-1.0.0-android-direct.apk  : cede1f501808a4e0d496da74a9e8105ddca7f81a45656616ca64237920b5d794
+LanHop-1.0.0-Windows-x64.zip     : 9df2cf3d021a74b245a5deb8777d8b2b7222dd34073846c2e664b30f359c3613
 ```
 
 ---
