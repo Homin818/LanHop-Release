@@ -17,7 +17,7 @@
 
 <div align="center">
 
-| iOS / iPadOS（App Store 非大陆区） | Android 正式版 APK | LanHop 官网（智能分流） |
+| iOS / iPadOS（App Store） | Android 正式版 APK | LanHop 官网（智能分流） |
 | :---: | :---: | :---: |
 | <img src="../../assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="../../assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="../../assets/website-qr.png" width="160" alt="Website QR" /> |
 | [打开 App Store](https://apps.apple.com/app/id6846344981) | [下载 APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [访问官网](https://lanhop.app/) |
@@ -33,7 +33,7 @@
 | 平台 | 支持设备与架构 | 状态 | 全球下载 (GitHub Release) | 国内高速 (腾讯云 CDN) |
 | :--- | :--- | :---: | :--- | :--- |
 | **macOS** | macOS 14+ · Universal (Apple Silicon + Intel) · Apple 官方公证 | ✅ 已发布 | [Mac App Store](https://apps.apple.com/app/id6846344981) · [Notarized DMG](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-macOS-universal.dmg) (`9.2 MB`) | [国内高速 DMG](https://mmetap.com/lanhop/releases/LanHop-1.0.0-macOS-universal.dmg) |
-| **iOS / iPadOS** | iOS 17+ · iPhone 与 iPad | ✅ 已发布 | [App Store（非中国大陆区）](https://apps.apple.com/app/id6846344981) | — |
+| **iOS / iPadOS** | iOS 17+ · iPhone 与 iPad | ✅ 已发布 | [App Store](https://apps.apple.com/app/id6846344981) | — |
 | **Android** | Android 8.0+ · ARM64 + x86_64 · 手机 / 折叠屏 / 平板 / 车机 | ✅ 已发布 | [LanHop-1.0.0-android-direct.apk](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) (`17 MB`) | [国内高速 APK](https://mmetap.com/lanhop/releases/LanHop-1.0.0-android-direct.apk) |
 | **HarmonyOS NEXT** | HarmonyOS 5.0+ · 手机 / 平板 / PC (2in1) | ⏳ 即将发布 | 华为应用市场即将上架 | — |
 | **Windows** | Windows 10 / 11 · `x64` & `ARM64` | ✅ 已发布 | [x64](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-x64.zip) (`65 MB`) · [ARM64](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-arm64.zip) (`63 MB`) | [x64 CDN](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-x64.zip) · [ARM64 CDN](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-arm64.zip) |

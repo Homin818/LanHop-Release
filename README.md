@@ -33,7 +33,7 @@
 | Platform | Supported Devices | Status | Global (GitHub Release) | China CDN Mirror |
 | :--- | :--- | :---: | :--- | :--- |
 | **macOS** | macOS 14+ · Universal (Apple Silicon & Intel) · Apple Notarized | ✅ Live | [Mac App Store](https://apps.apple.com/app/id6846344981) · [Notarized DMG](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-macOS-universal.dmg) (`9.2 MB`) | [China CDN DMG](https://mmetap.com/lanhop/releases/LanHop-1.0.0-macOS-universal.dmg) |
-| **iOS / iPadOS** | iOS 17+ · iPhone & iPad | ✅ Live | [App Store (Outside Mainland China)](https://apps.apple.com/app/id6846344981) | — |
+| **iOS / iPadOS** | iOS 17+ · iPhone & iPad | ✅ Live | [App Store](https://apps.apple.com/app/id6846344981) | — |
 | **Android** | Android 8.0+ · ARM64 + x86_64 · Phone, Foldable, Tablet & Car | ✅ Live | [LanHop-1.0.0-android-direct.apk](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) (`17 MB`) | [China CDN APK](https://mmetap.com/lanhop/releases/LanHop-1.0.0-android-direct.apk) |
 | **HarmonyOS NEXT** | HarmonyOS 5.0+ · Phone, Tablet & PC (2in1) | ⏳ Coming Soon | Huawei AppGallery Coming Soon | — |
 | **Windows** | Windows 10 / 11 · `x64` & `ARM64` | ✅ Live | [x64](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-x64.zip) (`65 MB`) · [ARM64](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-Windows-arm64.zip) (`63 MB`) | [x64 CDN](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-x64.zip) · [ARM64 CDN](https://mmetap.com/lanhop/releases/LanHop-1.0.0-Windows-arm64.zip) |
