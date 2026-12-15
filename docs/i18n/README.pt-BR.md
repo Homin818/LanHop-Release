@@ -5,7 +5,7 @@
   <p>
     <a href="https://lanhop.app/"><img src="https://img.shields.io/badge/Website-lanhop.app-2563EB?style=flat-square" alt="Website" /></a>
     <a href="https://github.com/Homin818/LanHop-Release/releases/latest"><img src="https://img.shields.io/github/v/release/Homin818/LanHop-Release?style=flat-square&color=10B981&label=Latest" alt="Latest Release" /></a>
-    <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
+    <a href="https://apps.apple.com/app/id6846344981"><img src="https://img.shields.io/badge/App%20Store-iOS%20%2F%20iPadOS%20%2F%20macOS-000000?style=flat-square&logo=apple" alt="App Store" /></a>
     <img src="https://img.shields.io/badge/Security-TLS%201.3%20%7C%20Zero%20Cloud-06B6D4?style=flat-square" alt="TLS 1.3" />
   </p>
   <p><a href="../../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <strong>Português</strong> · <a href="README.ru.md">Русский</a></p>
@@ -32,7 +32,7 @@
 
 | Plataforma | Dispositivos suportados | Status | Global (GitHub Release) | Mirror CDN China |
 | :--- | :--- | :---: | :--- | :--- |
-| **macOS** | macOS 14+ · Universal (Apple Silicon e Intel) · Notarizado pela Apple | ✅ Disponível | [LanHop-1.0.0-macOS-universal.dmg](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-macOS-universal.dmg) (`9.2 MB`) | [CDN China DMG](https://mmetap.com/lanhop/releases/LanHop-1.0.0-macOS-universal.dmg) |
+| **macOS** | macOS 14+ · Universal (Apple Silicon e Intel) · Notarizado pela Apple | ✅ Disponível | [Mac App Store](https://apps.apple.com/app/id6846344981) · [Notarized DMG](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-macOS-universal.dmg) (`9.2 MB`) | [CDN China DMG](https://mmetap.com/lanhop/releases/LanHop-1.0.0-macOS-universal.dmg) |
 | **iOS / iPadOS** | iOS 17+ · iPhone e iPad | ✅ Disponível | [App Store](https://apps.apple.com/app/id6846344981) | — |
 | **Android** | Android 8.0+ · ARM64 + x86_64 · Celular, Dobrável, Tablet e Carro | ✅ Disponível | [LanHop-1.0.0-android-direct.apk](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) (`17 MB`) | [CDN China APK](https://mmetap.com/lanhop/releases/LanHop-1.0.0-android-direct.apk) |
 | **HarmonyOS NEXT** | HarmonyOS 5.0+ · Celular, Tablet e PC | ⏳ Em breve | Em breve na AppGallery | — |
