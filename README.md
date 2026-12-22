@@ -20,7 +20,7 @@
 | iOS / iPadOS (App Store) | Android Direct APK | Official Website |
 | :---: | :---: | :---: |
 | <img src="assets/ios-appstore-qr.png" width="160" alt="iOS App Store QR" /> | <img src="assets/android-apk-qr.png" width="160" alt="Android APK QR" /> | <img src="assets/website-qr.png" width="160" alt="Website QR" /> |
-| [Open App Store](https://apps.apple.com/app/id6846344981) | [Download APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Visit Website](https://lanhop.app/) |
+| <a href="https://apps.apple.com/app/id6846344981"><img src="https://lanhop.app/assets/appstore-badge-en.svg" alt="Download on the App Store" height="40" /></a> | [Download APK (17 MB)](https://github.com/Homin818/LanHop-Release/releases/download/v1.0.0/LanHop-1.0.0-android-direct.apk) | [Visit Website](https://lanhop.app/) |
 
 </div>
 
